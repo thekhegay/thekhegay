@@ -1,6 +1,6 @@
 # Hello 👋
 
-Tech Lead · Solutions Architect · Head of Engineering.
+Tech Lead · Solution Architect · Head of Engineering.
 
 #### OPEN SOURCE CONTRIBUTIONS
 
