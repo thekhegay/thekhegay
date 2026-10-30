@@ -15,3 +15,4 @@ Tech Lead · Solution Architect · Head of Engineering.
 
 - [ngwr](https://github.com/thekhegay/ngwr) — signals-first Angular UI library: standalone, zoneless, Signal Forms-native, SSR-safe, themed with CSS variables. [ngwr.dev](https://ngwr.dev)
 - [ngtrue](https://github.com/thekhegay/ngtrue) — checks that keep an Angular library true: a Signal Forms control conformance suite and packaging checks. [ngtrue.khegay.dev](https://ngtrue.khegay.dev)
+- [nestjs-valkey](https://github.com/thekhegay/nestjs-valkey) — Valkey and Redis stores for `@nestjs/locks` and `@nestjs/idempotency`, on valkey-glide or ioredis, standalone or cluster. [npm](https://www.npmjs.com/package/nestjs-valkey)
