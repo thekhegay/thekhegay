@@ -7,7 +7,6 @@ Tech Lead · Solution Architect · Head of Engineering.
 - [angular](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3Aangular&type=pullrequests)
 - [nestjs](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3Anestjs&type=pullrequests)
 - [ng-packagr](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3Ang-packagr&type=pullrequests)
-- [NG-ZORRO](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3ANG-ZORRO&type=pullrequests)
 - [OpenAPITools](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3AOpenAPITools&type=pullrequests)
 - [eslint-plugin-import-x](https://github.com/search?q=is%3Apr+author%3Athekhegay+repo%3Aun-ts%2Feslint-plugin-import-x&type=pullrequests)
 
