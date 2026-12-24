@@ -1,8 +1,6 @@
 # Hello 👋
 
-### Principal Engineer
-
-###### Also Tech Lead, Solution Architect, Head of Engineering · former designer and art director
+**Principal Engineer**<br><sub>Also Tech Lead, Solution Architect, Head of Engineering · former designer and art director</sub>
 
 #### OPEN SOURCE CONTRIBUTIONS
 
