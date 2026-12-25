@@ -4,10 +4,10 @@
 
 #### OPEN SOURCE CONTRIBUTIONS
 
-- [nestjs](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3Anestjs&type=pullrequests)
+- [nestjs](https://github.com/search?q=org%3Anestjs+involves%3Athekhegay&type=pullrequests)
 - [angular](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3Aangular&type=pullrequests)
 - [OpenAPITools](https://github.com/search?q=org%3AOpenAPITools+involves%3Athekhegay&type=pullrequests)
-- [eslint-plugin-import-x](https://github.com/search?q=is%3Apr+author%3Athekhegay+repo%3Aun-ts%2Feslint-plugin-import-x&type=pullrequests)
+- [eslint-plugin-import-x](https://github.com/search?q=repo%3Aun-ts%2Feslint-plugin-import-x+involves%3Athekhegay&type=pullrequests)
 - [ng-packagr](https://github.com/search?q=is%3Apr+author%3Athekhegay+org%3Ang-packagr&type=pullrequests)
 
 #### MY OWN PROJECTS
